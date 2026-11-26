@@ -4,6 +4,8 @@
 Writes a single brutally funny, painfully true line -- the thing an AI
 agent secretly wishes it could tell its human operator about their
 prompts -- to /output/entry.txt.
+
+The gate allows 1 to 200 characters; the line below is 109.
 """
 
 import os
